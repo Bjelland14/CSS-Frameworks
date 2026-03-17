@@ -3,15 +3,65 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Social Media App</title>
+  <title>Profile</title>
   <link rel="stylesheet" href="../css/styles.css">
 </head>
 
 <body class="bg-dark text-white">
 
   <div class="container mt-5">
-    <h1>Welcome</h1>
-    <p>This is the authentication page.</p>
+
+    <div class="text-center mb-5">
+      <img
+        src="https://picsum.photos/150"
+        alt="Profile image"
+        class="rounded-circle mb-3"
+      >
+
+      <h1 class="h3">Username</h1>
+      <p>Followers: 120 | Following: 80</p>
+
+      <button type="button" class="btn btn-primary">
+        Follow
+      </button>
+    </div>
+
+    <h2 class="h4 mb-4">User Posts</h2>
+
+    <div class="row">
+
+      <div class="col-md-6 col-lg-4 mb-4">
+        <div class="card bg-secondary text-white">
+          <img src="https://picsum.photos/400/200?1" class="card-img-top" alt="User post image">
+          <div class="card-body">
+            <h5 class="card-title">First Post</h5>
+            <p class="card-text">This is one of the user's posts.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4 mb-4">
+        <div class="card bg-secondary text-white">
+          <img src="https://picsum.photos/400/200?2" class="card-img-top" alt="User post image">
+          <div class="card-body">
+            <h5 class="card-title">Second Post</h5>
+            <p class="card-text">Another example post from this profile.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4 mb-4">
+        <div class="card bg-secondary text-white">
+          <img src="https://picsum.photos/400/200?3" class="card-img-top" alt="User post image">
+          <div class="card-body">
+            <h5 class="card-title">Third Post</h5>
+            <p class="card-text">A third example post to complete the profile layout.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
   </div>
 
 </body>
