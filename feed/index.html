@@ -14,9 +14,10 @@
   <h1 class="mb-4">Feed</h1>
 
   <!-- Search + Sort -->
-  <div class="row mb-4">
+  <div class="row mb-4 align-items-end">
 
     <div class="col-md-8">
+      <label class="form-label">Search</label>
       <input type="search" class="form-control" placeholder="Search posts">
     </div>
 
@@ -32,24 +33,24 @@
   </div>
 
   <!-- Posts -->
-  <div class="row">
+  <div class="row g-4">
 
-    <div class="col-md-6 col-lg-4 mb-4">
-      <div class="card bg-secondary text-white post-card">
-        <img src="https://picsum.photos/400/200" class="card-img-top">
+    <div class="col-md-6 col-lg-4">
+      <div class="card bg-secondary text-white post-card h-100">
+        <img src="https://picsum.photos/400/200" class="card-img-top" alt="Post image">
         <div class="card-body">
-          <h5>Post Title</h5>
-          <p>Example post</p>
+          <h5 class="card-title">Post Title</h5>
+          <p class="card-text">Example post</p>
         </div>
       </div>
     </div>
 
-    <div class="col-md-6 col-lg-4 mb-4">
-      <div class="card bg-secondary text-white post-card">
-        <img src="https://picsum.photos/401/200" class="card-img-top">
+    <div class="col-md-6 col-lg-4">
+      <div class="card bg-secondary text-white post-card h-100">
+        <img src="https://picsum.photos/401/200" class="card-img-top" alt="Post image">
         <div class="card-body">
-          <h5>Another Post</h5>
-          <p>Example post</p>
+          <h5 class="card-title">Another Post</h5>
+          <p class="card-text">Example post</p>
         </div>
       </div>
     </div>
@@ -59,12 +60,12 @@
   <!-- Create Post -->
   <div class="mt-5">
 
-    <h3>Create new post</h3>
+    <h3 class="mb-3">Create new post</h3>
 
-    <form>
+    <form class="card bg-secondary text-white p-3">
 
       <div class="mb-3">
-        <textarea class="form-control" placeholder="Write something..."></textarea>
+        <textarea class="form-control" rows="3" placeholder="Write something..."></textarea>
       </div>
 
       <div class="mb-3">
