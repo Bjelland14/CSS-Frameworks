@@ -7,10 +7,11 @@ ChatGPT
 29.03.26 – 12.04.26
 
 ## Purpose
-Guidance with HTML structure, Bootstrap layout, and general frontend development.
+Guidance with HTML structure, Bootstrap layout, and general frontend development. Understanding how to structure responsive layouts using Bootstrap.
 
 ## What AI Was Used For
 - Fixing layout issues such as keeping the footer at the bottom
+- Adjusting and improving button layout and styling using Bootstrap classes
 - Implementing a responsive Bootstrap navbar with mobile toggle
 - Ensuring correct use of Bootstrap with Sass (via npm, not CDN)
 - Debugging file paths (e.g., correct use of ../ for node_modules)

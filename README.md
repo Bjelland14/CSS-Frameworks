@@ -1,4 +1,4 @@
-# social Media Ui
+# social Media UI
 
 This project is a simple social media user interface built using Bootstrap and Sass.
 
@@ -23,4 +23,4 @@ This project is a simple social media user interface built using Bootstrap and S
 
 ## Notes
 
- Bootstrap is installed and used via npm.
+ Bootstrap is installed and used via npm, and no CDN links are used.
