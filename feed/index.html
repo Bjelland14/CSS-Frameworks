@@ -7,12 +7,12 @@
   <link rel="stylesheet" href="../css/styles.css">
 </head>
 
-<body class="bg-dark text-white d-flex flex-column min-vh-100">
+<body class="d-flex flex-column min-vh-100">
 
-  <nav class="navbar navbar-expand-lg navbar-dark bg-secondary">
+  <nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom">
   <div class="container">
 
-    <a class="navbar-brand" href="../index.html">SocialApp</a>
+    <a class="navbar-brand fw-bold text-primary" href="../index.html">SocialApp</a>
 
     <!-- Toggle button -->
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-label="Toggle navigation">
@@ -22,9 +22,9 @@
     <!-- Menu -->
     <div class="collapse navbar-collapse" id="navbarNav">
       <div class="ms-auto d-flex flex-column flex-lg-row">
-        <a class="btn btn-outline-light me-lg-2 mb-2 mb-lg-0 active" aria-current="page" href="../feed/index.html">Feed</a>
-        <a class="btn btn-outline-light me-lg-2 mb-2 mb-lg-0" href="../profile/index.html">Profile</a>
-        <a class="btn btn-light" href="../index.html">Log out</a>
+        <a class="btn btn-outline-primary me-lg-2 mb-2 mb-lg-0 active" aria-current="page" href="../feed/index.html">Feed</a>
+        <a class="btn btn-outline-primary me-lg-2 mb-2 mb-lg-0" href="../profile/index.html">Profile</a>
+        <a class="btn btn-primary" href="../index.html">Log out</a>
       </div>
     </div>
 
@@ -59,7 +59,7 @@
       <div class="row g-4">
 
         <div class="col-md-6 col-lg-4">
-          <div class="card bg-secondary text-white post-card h-100">
+          <div class="card shadow-sm post-card h-100">
             <img src="https://picsum.photos/400/200" class="card-img-top" alt="Post image">
             <div class="card-body">
               <h5 class="card-title">Post Title</h5>
@@ -69,7 +69,7 @@
         </div>
 
         <div class="col-md-6 col-lg-4">
-          <div class="card bg-secondary text-white post-card h-100">
+          <div class="card shadow-sm post-card h-100">
             <img src="https://picsum.photos/401/200" class="card-img-top" alt="Post image">
             <div class="card-body">
               <h5 class="card-title">Another Post</h5>
@@ -85,7 +85,7 @@
 
         <h3 class="mb-3">Create new post</h3>
 
-        <form class="card bg-secondary text-white p-3">
+        <form class="card shadow-sm p-3">
 
           <div class="mb-3">
             <textarea class="form-control" rows="3" placeholder="Write something..."></textarea>
@@ -95,7 +95,7 @@
             <input type="url" class="form-control" placeholder="Image URL">
           </div>
 
-          <button type="submit" class="btn btn-success">
+          <button type="submit" class="btn btn-primary">
             Post
           </button>
 
@@ -107,7 +107,7 @@
   </main>
 
  <!-- FOOTER -->
-  <footer class="bg-secondary text-center text-white py-3">
+  <footer class="bg-white border-top text-center text-secondary py-3">
     <div class="container">
       <small> &copy; 2026 SocialApp</small>
     </div>

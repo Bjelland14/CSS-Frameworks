@@ -7,12 +7,12 @@
   <link rel="stylesheet" href="css/styles.css">
 </head>
 
-<body class="bg-dark text-white d-flex flex-column min-vh-100">
+<body class="d-flex flex-column min-vh-100">
 
-  <nav class="navbar navbar-expand-lg navbar-dark bg-secondary">
+  <nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom">
   <div class="container">
 
-    <a class="navbar-brand" href="index.html">SocialApp</a>
+    <a class="navbar-brand fw-bold text-primary" href="index.html">SocialApp</a>
 
   </div>
 </nav>
@@ -20,21 +20,21 @@
   <!-- MAIN CONTENT -->
   <main class="flex-grow-1">
     <div class="container mt-5 d-flex justify-content-center">
-      <div class="auth-container w-100">
+      <div class="auth-container w-100 card shadow-sm p-4">
 
         <h1 class="text-center mb-3">Social Media</h1>
-        <p class="text-center mb-4">Login to your account</p>
+        <p class="text-center text-secondary mb-4">Login to your account</p>
 
         <form action="profile/index.html">
 
           <div class="mb-3">
             <label for="email" class="form-label">Email</label>
-            <input id="email" type="email" class="form-control" required>
+            <input id="email" type="email" class="form-control" placeholder="you@example.com" required>
           </div>
 
           <div class="mb-3">
             <label for="password" class="form-label">Password</label>
-            <input id="password" type="password" class="form-control" minlength="8" required>
+            <input id="password" type="password" class="form-control" placeholder="At least 8 characters" minlength="8" required>
           </div>
 
           <button type="submit" class="btn btn-primary w-100">
@@ -48,7 +48,7 @@
   </main>
 
   <!-- FOOTER -->
-  <footer class="bg-secondary text-center text-white py-3">
+  <footer class="bg-white border-top text-center text-secondary py-3">
     <div class="container">
       <small> &copy; 2026 SocialApp</small>
     </div>
