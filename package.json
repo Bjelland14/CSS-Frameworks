@@ -1,0 +1,25 @@
+{
+  "name": "social-media-ui",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "sass scss/styles.scss css/styles.css --watch",
+    "build:css": "sass scss/styles.scss css/styles.css --style=compressed"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Bjelland14/social-media-ui.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Bjelland14/social-media-ui/issues"
+  },
+  "homepage": "https://github.com/Bjelland14/social-media-ui#readme",
+  "dependencies": {
+    "bootstrap": "^5.3.8",
+    "sass": "^1.98.0"
+  }
+}
